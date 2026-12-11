@@ -1,0 +1,907 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#"
+     xml:base="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management"
+     xmlns:dm="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management">
+        <rdfs:comment>this is an ontology about disaster management</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#affectedLocation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#affectedLocation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#causedDamageTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#causedDamageTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasImpact"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InfrastructureDamage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#deployedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#deployedTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasCasualtyRecord -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasCasualtyRecord">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasImpact"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasEvacuation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasEvacuation">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasResponse"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Evacuation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasImpact -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasImpact">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasMedicalFacility -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasMedicalFacility">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#MedicalFacility"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasResponse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasResponse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasShelter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#hasShelter">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Shelter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#locatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#locatedIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#managedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#managedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#occurredIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#occurredIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#providedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#providedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanitarianAid"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#receivedAidFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#receivedAidFrom">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#requiresSupply -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#requiresSupply">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefSupply"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#affectedPopulation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#affectedPopulation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanImpact"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#deathCount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#deathCount">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#disasterName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#disasterName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#economicLossUSD -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#economicLossUSD">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EconomicLoss"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#eventDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#eventDate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#injuryCount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#injuryCount">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#latitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#latitude">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#longitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#longitude">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#magnitude -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#magnitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#responseDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#responseDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#severityLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#severityLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#shelterCapacity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#shelterCapacity">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Shelter"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#deathCount"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#injuryCount"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#City -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Cyclone -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Cyclone">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#occurredIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#disasterName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#eventDate"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Drought -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Drought">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#magnitude"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EconomicLoss -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EconomicLoss">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Evacuation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Evacuation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Flood -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Flood">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanImpact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanImpact">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanInducedDisaster -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanInducedDisaster">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanitarianAid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanitarianAid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#providedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InfrastructureDamage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InfrastructureDamage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DisasterImpact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Landslide -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Landslide">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#MedicalFacility -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#MedicalFacility">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Disaster"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Region -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Region">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Location"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefOrganisation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefOrganisation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Organisation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefSupply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefSupply">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Resource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#RescueOperation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#RescueOperation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EmergencyResponse"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Resource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Resource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Shelter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Shelter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Resource"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#shelterCapacity"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Wildfire -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Wildfire">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#NaturalDisaster"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Australia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Australia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#AustraliaBushfires2019 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#AustraliaBushfires2019">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Wildfire"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Australia"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Australia"/>
+        <disasterName>Australia Bushfires 2019</disasterName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CaliforniaWildfires2018 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CaliforniaWildfires2018">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Wildfire"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates"/>
+        <disasterName>California Wildfires 2018</disasterName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoEmergencyShelter -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoEmergencyShelter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Shelter"/>
+        <shelterCapacity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">750</shelterCapacity>
+        <rdfs:comment>Synthetic demonstration resource for ontology testing.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoFoodSupply -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoFoodSupply">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefSupply"/>
+        <rdfs:comment>Synthetic demonstration resource for ontology testing.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoMedicalFacility -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#DemoMedicalFacility">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#MedicalFacility"/>
+        <rdfs:comment>Synthetic demonstration resource for ontology testing.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEconomicLoss -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEconomicLoss">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#EconomicLoss"/>
+        <economicLossUSD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">125000000000</economicLossUSD>
+        <rdfs:comment>NOAA 2018 estimate of physical damage costs in USD.</rdfs:comment>
+        <rdfs:seeAlso rdf:resource="https://www.weather.gov/media/publications/assessments/harvey6-18.pdf"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEvacuation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEvacuation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Evacuation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HurricaneHarvey2017 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HurricaneHarvey2017">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Cyclone"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates"/>
+        <hasEvacuation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEvacuation"/>
+        <hasImpact rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HarveyEconomicLoss"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates"/>
+        <disasterName>Hurricane Harvey 2017</disasterName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Indonesia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Indonesia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#IndonesiaEarthquake2004 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#IndonesiaEarthquake2004">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Indonesia"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Indonesia"/>
+        <disasterName>Indonesia Earthquake 2004</disasterName>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2004-12-26T00:00:00</eventDate>
+        <magnitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.1</magnitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InternationalFederationRedCross -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InternationalFederationRedCross">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefOrganisation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Japan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Japan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#JapanCasualtyRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#JapanCasualtyRecord">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+        <deathCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15897</deathCount>
+        <rdfs:seeAlso rdf:resource="https://www.tcmb.gov.tr/wps/wcm/connect/326dca99-a592-4c99-add9-8fe9e663e126/wp2607.pdf"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#JapanEarthquake2011 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#JapanEarthquake2011">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Japan"/>
+        <hasCasualtyRecord rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#JapanCasualtyRecord"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Japan"/>
+        <disasterName>Japan Earthquake 2011</disasterName>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2011-03-11T00:00:00</eventDate>
+        <magnitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.1</magnitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirCasualtyRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirCasualtyRecord">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+        <deathCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">87351</deathCount>
+        <rdfs:seeAlso rdf:resource="https://www.tcmb.gov.tr/wps/wcm/connect/326dca99-a592-4c99-add9-8fe9e663e126/wp2607.pdf"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirEarthquake2005 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirEarthquake2005">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <causedDamageTo rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirInfrastructureDamage"/>
+        <hasCasualtyRecord rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirCasualtyRecord"/>
+        <hasResponse rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirRescueOperation"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <disasterName>Kashmir Earthquake 2005</disasterName>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2005-10-08T00:00:00</eventDate>
+        <magnitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.6</magnitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirInfrastructureDamage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirInfrastructureDamage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#InfrastructureDamage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirRescueOperation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#KashmirRescueOperation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#RescueOperation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2005-10-08T00:00:00</eventDate>
+        <magnitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.6</magnitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2010 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2010">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Flood"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <disasterName>Pakistan Floods 2010</disasterName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Flood"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <hasImpact rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022HumanImpact"/>
+        <hasResponse rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022Aid"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Pakistan"/>
+        <disasterName>Pakistan Floods 2022</disasterName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022Aid -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022Aid">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanitarianAid"/>
+        <providedBy rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedNationsICEF"/>
+        <rdfs:seeAlso rdf:resource="https://www.unicef.org/press-releases/more-three-million-children-risk-devastating-floods-hit-pakistan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022HumanImpact -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanFlood2022HumanImpact">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#HumanImpact"/>
+        <affectedPopulation rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33000000</affectedPopulation>
+        <rdfs:seeAlso rdf:resource="https://www.unicef.org/press-releases/more-three-million-children-risk-devastating-floods-hit-pakistan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanRedCrescent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#PakistanRedCrescent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefOrganisation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Turkey -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Turkey">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#TurkeyCasualtyRecord -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#TurkeyCasualtyRecord">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#CasualtyRecord"/>
+        <deathCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">62013</deathCount>
+        <rdfs:comment>Combined Turkey-Syria disaster estimate.</rdfs:comment>
+        <rdfs:seeAlso rdf:resource="https://www.tcmb.gov.tr/wps/wcm/connect/326dca99-a592-4c99-add9-8fe9e663e126/wp2607.pdf"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#TurkeyEarthquake2023 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#TurkeyEarthquake2023">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Earthquake"/>
+        <affectedLocation rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Turkey"/>
+        <hasCasualtyRecord rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#TurkeyCasualtyRecord"/>
+        <occurredIn rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Turkey"/>
+        <disasterName>Turkey Earthquake 2023</disasterName>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-02-06T00:00:00</eventDate>
+        <magnitude rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.8</magnitude>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedNationsICEF -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedNationsICEF">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#ReliefOrganisation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#UnitedStates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/taimu/ontologies/2026/10/Disaster_management#Country"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
